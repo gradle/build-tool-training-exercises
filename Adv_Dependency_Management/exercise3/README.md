@@ -87,8 +87,8 @@ Manually add entries in the verification file for the relevant files. You can
 refer to the outline given below.
 
 *Hint*: Get the `sha1` values from the following locations:
-* [gson](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.10.1/)
-* [gson-parent](https://repo1.maven.org/maven2/com/google/code/gson/gson-parent/2.10.1/)
+* [gson](https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/)
+* [gson-parent](https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10.1/)
 
 ```xml
 <component group="com.google.code.gson" name="gson" version="2.10.1">
